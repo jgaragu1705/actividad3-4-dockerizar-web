@@ -1,0 +1,9 @@
+services:
+  web:
+    # Imagen publicada en Docker Hub con mi usuario y una etiqueta concreta (no se construye con build)
+    image: jgaragu1705/nginx-2048:1.0
+    # El puerto 80 de la máquina va al puerto 80 del contenedor (nginx)
+    ports:
+      - 80:80
+    # Si el contenedor se para de forma inesperada, Docker lo vuelve a arrancar
+    restart: always
